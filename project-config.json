@@ -1,0 +1,13 @@
+{
+    "name": "Scrolling",
+    "description": "Project Scrolling",
+    "toolkit": "kick",
+    "sources": [
+        "src/main.asm"
+    ],
+    "build": "debug",
+    "definitions": [],
+    "includes": [],
+    "args": [],
+    "compiler": ""
+}
